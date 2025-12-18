@@ -1,0 +1,8 @@
+Question 7 
+    react-test-renderer is not installed in your project. 
+     npm install --save-dev react-test-renderer
+
+Question 11 
+     npm install --save-dev @testing-library/react-hooks
+     option npm install --save-dev @testing-library/react-hooks --legacy-peer-deps
+
